@@ -379,7 +379,7 @@ button {
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
 }
 
-.product-cards h4 {
+.product-cards h4,h3 {
     color: var(--primary-color);
     font-size: var(--font-size-card);
     margin-bottom: 8px;
@@ -680,6 +680,10 @@ button {
     margin: 0;
     padding: 0.75rem 1rem 1rem;
     text-align: center;
+}
+
+.follow img {
+    border-radius: 8px;
 }
 
 @media (max-width: 700px) {

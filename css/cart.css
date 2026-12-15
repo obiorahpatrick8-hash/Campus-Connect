@@ -250,7 +250,7 @@ body {
     grid-area: image;
     width: 105px;
     height: 105px;
-    object-fit: contain;
+    object-fit: cover;
     background: #f1f5ff;
     border-radius: 12px;
 }
@@ -449,7 +449,7 @@ button {
 }
 
 #total {
-    color: blue;
+    color: green;
 }
 
 .line {
