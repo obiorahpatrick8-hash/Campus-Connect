@@ -483,6 +483,26 @@ button {
     border-radius: 10px;
 }
 
+.delivery > div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.delivery > div > span {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delivery-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
 #logo {
     display: flex;
     width: 50px;
