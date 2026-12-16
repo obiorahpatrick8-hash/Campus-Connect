@@ -208,9 +208,35 @@ button {
 
 .down {
     display: flex;
+    flex-direction: row;
     gap: 1rem;
-    margin-top: 2rem;
-    justify-content: flex-end;
+    margin-top: 3rem;
+    justify-content: center;
+}
+
+.down > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+}
+
+.down > div > span {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    padding-right: 0.6rem;
+    border-right: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.down-copy h4,
+.down-copy p {
+    margin: 0;
+}
+
+.down-copy h4 {
+    white-space: nowrap;
 }
 
 #card-head {
@@ -229,6 +255,11 @@ button {
     padding-right: 1rem;
     margin-right: 1rem;
     background-color: transparent;
+}
+
+#card-head button:hover,
+#product-head button:hover {
+    color: var(--secondary-color);
 }
 
 .container {
@@ -379,7 +410,8 @@ button {
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
 }
 
-.product-cards h4,h3 {
+.product-cards h4,
+h3 {
     color: var(--primary-color);
     font-size: var(--font-size-card);
     margin-bottom: 8px;
@@ -610,7 +642,152 @@ button {
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
 }
 
-#about {
+.about-web {
+    background-image: url(../images/about-web.png);
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    box-sizing: border-box;
+    width: 85%;
+    height: 27rem;
+    border-radius: 8px;
+    padding: 2rem;
+    padding-left: 2rem;
+    margin: 1rem;
+    margin-left: 2rem;
+    align-items: start;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.abt {
+    background-color: rgb(235, 160, 99);
+    width: 15rem;
+    height: 2rem;
+    border-radius: 10px;
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+#i {
+    color: #ffffff;
+    font-size: 0.9rem;
+    background-color: var(--secondary-color);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+}
+
+.abt p {
+    color: rgb(215, 70, 8);
+}
+
+.about-head {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    padding-top: 0.5rem;
+}
+
+.about-head span {
+    color: var(--primary-color);
+}
+
+.body {
+    width: 100%;
+    text-align: left;
+}
+
+.body p {
+    width: 100%;
+    margin-left: 0;
+    margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    line-break: auto;
+    text-align: left;
+    font-weight: 500;
+    font-size: 1rem;
+    justify-content: left;
+}
+
+.about-web button {
+    width: 10rem;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    color: var(--cards);
+    background-color: rgb(50, 91, 197);
+    align-content: end;
+    margin-top: 1rem;
+    box-shadow: 0 3px 10px rgba(214, 227, 250, 0.7);
+}
+
+.about-web button:hover {
+    background-color: rgb(50, 91, 197);
+    transform: translateY(-3px);
+    box-shadow: 0 3px 10px rgba(214, 227, 250, 0.7);
+}
+
+.benefits {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%;
+    margin-top: auto;
+    padding-top: 1.5rem;
+    justify-content: space-evenly;
+}
+
+.benefit-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    width: 30%;
+}
+
+.benefit-item>span {
+    font-size: 1.5rem;
+}
+
+.line {
+    width: 1px;
+    height: 3.75rem;
+    flex-shrink: 0;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.benefit-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.benefit-copy h3 {
+    display: block;
+}
+
+.benefit-copy p {
+    display: block;
+    margin: 0;
+    color: #424141;
+}
+
+
+#about-info {
     padding-top: 2rem;
     background-image: url(../images/foot.png);
     background-size: cover;
@@ -627,13 +804,13 @@ button {
     height: 13rem;
 }
 
-#about>div:last-child {
+#about-info>div:last-child {
     display: flex;
     justify-content: flex-end;
     padding: 0 2rem 1rem;
 }
 
-#about .btn {
+#about-info .btn {
     display: inline-block;
     border: none;
     background-color: transparent;
@@ -641,7 +818,7 @@ button {
     font-weight: 600;
 }
 
-#about .btn:hover {
+#about-info .btn:hover {
     transform: translateY(-3px);
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
 }
@@ -697,6 +874,24 @@ button {
     }
 }
 
+@media (max-width: 900px) {
+    .about-web {
+        width: calc(100% - 2rem);
+        height: auto;
+        min-height: 27rem;
+        margin: 1rem auto;
+    }
+
+    .benefits {
+        flex-wrap: wrap;
+    }
+
+    .benefit-item {
+        flex: 1 1 14rem;
+        width: auto;
+    }
+}
+
 @media (max-width: 420px) {
     .foot-container {
         grid-template-columns: 1fr;
@@ -704,6 +899,45 @@ button {
 
     #logo {
         grid-column: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .about-web {
+        padding: 1.5rem;
+    }
+
+    .about-head {
+        font-size: clamp(1rem, 4vw, 1.5rem);
+    }
+
+    .benefits {
+        flex-direction: column;
+        gap: 1.25rem;
+        margin-top: 2rem;
+    }
+
+    .benefit-item {
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .about-web {
+        padding: 1rem;
+    }
+
+    .abt {
+        width: fit-content;
+        max-width: 100%;
+        box-sizing: border-box;
+        gap: 0.75rem;
+        padding: 0 0.75rem;
+    }
+
+    .about-head {
+        font-size: 1rem;
     }
 }
 
