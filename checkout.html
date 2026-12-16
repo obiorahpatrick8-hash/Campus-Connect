@@ -61,7 +61,7 @@
                         </label>
                         <label for="phone-number">
                             <p>Phone Number</p>
-                            <input type="number" id="phone-number" name="phone-number" placeholder="081 *** *** **"
+                            <input type="tel" id="phone-number" name="phone-number" placeholder="081 *** *** **"
                                 required class="forms">
                         </label>
 
@@ -77,7 +77,7 @@
                                 <input type="text" name="city" id="city" placeholder="Akwa">
                             </label>
 
-                            <label for="State">
+                            <label for="state">
                                 <p>State</p>
                                 <input type="text" name="State" id="state" list="states" placeholder="enter your state"
                                     required>
@@ -96,12 +96,12 @@
                             </label>
                         </div>
                         <div class="delivery-type">
-                            <label for="">
-                                <input type="radio" name="delivery" value="1"> Standard Delivery (1-3 days)
+                            <label for="standard-delivery">
+                                <input type="radio" id="standard-delivery" name="delivery" value="1"> Standard Delivery (1-3 days)
                                 <span>&#8358;1,000</span>
                             </label>
-                            <label for="">
-                                <input type="radio" name="delivery" value="2"> Express Delivery (Next day)
+                            <label for="express-delivery">
+                                <input type="radio" id="express-delivery" name="delivery" value="2"> Express Delivery (Next day)
                                 <span>&#8358;2,500</span>
                             </label>
                         </div>
@@ -115,13 +115,13 @@
                     </div>
 
                     <form action="" id="pay">
-                        <label for="card">
+                        <label>
                             <input type="radio" name="payment" value="1">Pay with card <span>💳</span>
                         </label>
-                        <label for="transfer">
+                        <label>
                             <input type="radio" name="payment" value="2"> Bank Transfer <span>🏦</span>
                         </label>
-                        <label for="cash">
+                        <label>
                             <input type="radio" name="payment" value="3"> Cash on Delivery <span>💵</span>
                         </label>
                     </form>
